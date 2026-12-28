@@ -2,7 +2,7 @@
 
 ### ✨&nbsp; About Me
 
-🎓 Graduate student in Software Engineering at the **University of Science and Technology of China**.
+🎓 Second-year M.S. student in Software Engineering at the **University of Science and Technology of China**.
 
 **RL algorithm infra · agentic RL · train–inference consistency**
 
